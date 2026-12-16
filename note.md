@@ -11,4 +11,11 @@ make artisan cmd="migrate --seed" - Build schema and seed tables
 make composer cmd="require barryvdh/laravel-debugbar --dev" - Install debugbar. To disable set at src/.env APP_DEGUB=false
 
 
+make npm cmd="install tailwindcss @tailwindcss/vite" - Install TailwindCSS
+
+make npm cmd="run dev" - For running vite with terminal running
+make npm cmd="run build" - For running vite in background
+
+
+
 
