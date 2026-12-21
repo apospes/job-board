@@ -16,6 +16,8 @@ make npm cmd="install tailwindcss @tailwindcss/vite" - Install TailwindCSS
 make npm cmd="run dev" - For running vite with terminal running
 make npm cmd="run build" - For running vite in background
 
+make npm cmd="install -D @tailwindcss/forms" - Install TailwindCSS Form Plugin
+
 
 
 
