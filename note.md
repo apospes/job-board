@@ -18,6 +18,8 @@ make npm cmd="run build" - For running vite in background
 
 make npm cmd="install -D @tailwindcss/forms" - Install TailwindCSS Form Plugin
 
+make npm cmd="install alpinejs" - Install AlpineJS
+
 
 
 
