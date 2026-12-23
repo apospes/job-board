@@ -15,7 +15,10 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-
+        User::factory()->create([
+            'name' => 'Apostolos Pes',
+            'email' => 'apo@pes.gr',
+        ]);
         \App\Models\User::factory(300)->create();
 
         $users = \App\Models\User::all()->shuffle();
@@ -35,10 +38,5 @@ class DatabaseSeeder extends Seeder
         }
 
         // User::factory(10)->create();
-
-//        User::factory()->create([
-//            'name' => 'Test User',
-//            'email' => 'test@example.com',
-//        ]);
     }
 }

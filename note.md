@@ -20,6 +20,7 @@ make npm cmd="install -D @tailwindcss/forms" - Install TailwindCSS Form Plugin
 
 make npm cmd="install alpinejs" - Install AlpineJS
 
+default user Apostolos Pes - apo@pes.gr password
 
 
 
