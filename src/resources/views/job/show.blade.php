@@ -13,7 +13,7 @@
             </x-link-button>
         @else
             <div class="text-center text-sm font-medium text-slate-500">
-                You already applied to this job
+                You already applied to this job or login to apply
             </div>
         @endcan
     </x-job-card>

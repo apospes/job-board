@@ -31,7 +31,7 @@ Run **everything** from a WSL Ubuntu terminal, not PowerShell, CMD or Git Bash.
 git clone <repo url> <folder-name>
 cd <folder-name>
 ./setup.sh
-make artisan cmd="migrate --seed"
+Read note.md for necessary commands
 ```
 
 During `./setup.sh` you will see `warn Existing project: migrations were NOT run`.
